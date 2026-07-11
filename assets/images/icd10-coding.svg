@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <rect width="1200" height="720" fill="#020617"/>
+  <circle cx="235" cy="160" r="180" fill="#14b8a6" opacity=".18"/><circle cx="965" cy="600" r="210" fill="#2563eb" opacity=".2"/>
+  <rect x="95" y="84" width="1010" height="552" rx="32" fill="#f8fafc"/>
+  <text x="140" y="150" font-family="Inter,Arial" font-size="36" font-weight="900" fill="#0f172a">ICD-10 Clinical Coding Helper</text>
+  <text x="140" y="185" font-family="Inter,Arial" font-size="17" fill="#64748b">Learning prototype for diagnosis search, coding awareness, and reporting standardization</text>
+  <rect x="140" y="230" width="920" height="74" rx="18" fill="#e0f2fe" stroke="#bae6fd"/>
+  <text x="174" y="277" font-family="Inter,Arial" font-size="22" fill="#0369a1">Search diagnosis: dengue fever, hypertension, asthma...</text>
+  <g font-family="Inter,Arial">
+    <rect x="140" y="342" width="280" height="180" rx="24" fill="#ffffff" stroke="#e2e8f0"/><text x="172" y="394" font-size="22" font-weight="800" fill="#0f172a">A90</text><text x="172" y="430" font-size="17" fill="#475569">Dengue fever</text><text x="172" y="480" font-size="14" fill="#64748b">Infectious disease coding</text>
+    <rect x="460" y="342" width="280" height="180" rx="24" fill="#ffffff" stroke="#e2e8f0"/><text x="492" y="394" font-size="22" font-weight="800" fill="#0f172a">I10</text><text x="492" y="430" font-size="17" fill="#475569">Hypertension</text><text x="492" y="480" font-size="14" fill="#64748b">NCD register reporting</text>
+    <rect x="780" y="342" width="280" height="180" rx="24" fill="#ffffff" stroke="#e2e8f0"/><text x="812" y="394" font-size="22" font-weight="800" fill="#0f172a">J45</text><text x="812" y="430" font-size="17" fill="#475569">Asthma</text><text x="812" y="480" font-size="14" fill="#64748b">Clinical terminology</text>
+  </g>
+  <rect x="140" y="560" width="920" height="35" rx="17" fill="#0f766e" opacity=".9"/><text x="600" y="583" text-anchor="middle" font-family="Inter,Arial" font-size="15" fill="#fff">Use only for learning/demo — not a replacement for official clinical coding guidance</text>
+</svg>

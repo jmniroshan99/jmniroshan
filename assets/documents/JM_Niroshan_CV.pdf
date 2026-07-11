@@ -1,0 +1,105 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 3821 >>
+stream
+BT /F2 24 Tf 50 770 Td (JM Niroshan) Tj ET
+BT /F1 13 Tf 50 744 Td (Web Developer | Software Developer) Tj ET
+BT /F1 10.5 Tf 50 722 Td (Email: jmniroshan99@gmail.com) Tj ET
+BT /F1 10.5 Tf 50 702 Td (GitHub: github.com/jmniroshan99) Tj ET
+BT /F1 10.5 Tf 50 682 Td (LinkedIn: linkedin.com/in/jm-niroshan-891b471ab) Tj ET
+BT /F1 10.5 Tf 50 662 Td (Facebook: facebook.com/share/1B8TDrqTVM) Tj ET
+BT /F1 10.5 Tf 50 642 Td (Instagram: instagram.com/jmniroshan) Tj ET
+BT /F2 15 Tf 50 618 Td (Professional Summary) Tj ET
+0.10 0.58 0.86 RG 50 610 495 0 l S
+BT /F1 10.5 Tf 50 592 Td (Motivated Web Developer and Software Developer with hands-on experience building responsive) Tj ET
+BT /F1 10.5 Tf 50 578 Td (websites, admin portals, e-commerce systems, food ordering platforms, dashboards, and) Tj ET
+BT /F1 10.5 Tf 50 564 Td (Firebase-powered applications. Skilled in creating modern user interfaces, full-stack workflows,) Tj ET
+BT /F1 10.5 Tf 50 550 Td (authentication, CRUD operations, database integration, and polished portfolio-ready project) Tj ET
+BT /F1 10.5 Tf 50 536 Td (presentations.) Tj ET
+BT /F2 15 Tf 50 506 Td (Technical Skills) Tj ET
+0.10 0.58 0.86 RG 50 498 495 0 l S
+BT /F1 10.5 Tf 50 480 Td (- Frontend: HTML5, CSS3, JavaScript, React, Vite, Tailwind CSS, Framer Motion, responsive UI) Tj ET
+BT /F1 10.5 Tf 50 466 Td (  design) Tj ET
+BT /F1 10.5 Tf 50 446 Td (- Backend: PHP, Node.js, Express, REST APIs, secure middleware, SMTP email integration) Tj ET
+BT /F1 10.5 Tf 50 426 Td (- Databases and Cloud: MySQL, MongoDB, MongoDB Atlas, Firebase Authentication, Firestore,) Tj ET
+BT /F1 10.5 Tf 50 412 Td (  Firebase Storage, Firebase Hosting) Tj ET
+BT /F1 10.5 Tf 50 392 Td (- Programming: Python, Java, C, Kotlin, Flutter) Tj ET
+BT /F1 10.5 Tf 50 372 Td (- Features: Authentication, role-based access, dashboards, CRUD, cart/checkout, order) Tj ET
+BT /F1 10.5 Tf 50 358 Td (  tracking, contact forms, SEO structure) Tj ET
+BT /F2 15 Tf 50 328 Td (Project Experience) Tj ET
+0.10 0.58 0.86 RG 50 320 495 0 l S
+BT /F1 10.5 Tf 50 302 Td (- Passara Tamil Maha Vidyalayam Admin Portal - Built a SQL-backed backend admin portal for) Tj ET
+BT /F1 10.5 Tf 50 288 Td (  managing an official school website. The system includes secure admin login, dashboard) Tj ET
+BT /F1 10.5 Tf 50 274 Td (  navigation, image management, staff management, bulk staff image processing, student) Tj ET
+BT /F1 10.5 Tf 50 260 Td (  records, news management, achievements, A/L and O/L performance records, and scholarship) Tj ET
+BT /F1 10.5 Tf 50 246 Td (  performance management.) Tj ET
+BT /F1 10.5 Tf 50 226 Td (- Food Ordering Website - Developed a full-stack restaurant ordering platform with a modern) Tj ET
+BT /F1 10.5 Tf 50 212 Td (  customer interface, menu browsing, category filtering, product customization, cart and) Tj ET
+BT /F1 10.5 Tf 50 198 Td (  checkout flow, delivery and takeaway selection, Google/Facebook authentication, OTP) Tj ET
+BT /F1 10.5 Tf 50 184 Td (  verification, Stripe card payments, invoice emails, order tracking, and an admin/manager) Tj ET
+BT /F1 10.5 Tf 50 170 Td (  dashboard for food, category, order, customer, billing, sales analytics, and report) Tj ET
+BT /F1 10.5 Tf 50 156 Td (  management.) Tj ET
+BT /F1 10.5 Tf 50 136 Td (- SmartShop Pro - Created a full-stack e-commerce starter using React, Tailwind CSS, Framer) Tj ET
+BT /F1 10.5 Tf 50 122 Td (  Motion, Node.js, Express, Firebase Authentication, Firestore, Storage, and Firebase Hosting) Tj ET
+BT /F1 10.5 Tf 50 108 Td (  support. The system includes product browsing, product details, cart, checkout, wishlist,) Tj ET
+BT /F1 10.5 Tf 50 94 Td (  order tracking, user dashboard, admin dashboard, protected routes, role-based access,) Tj ET
+BT /F1 10.5 Tf 50 80 Td (  product CRUD, real-time order updates, and Firebase security rules.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 1900 >>
+stream
+BT /F1 10.5 Tf 50 770 Td (- Learning Management Dashboard - Designed a responsive learning dashboard for managing) Tj ET
+BT /F1 10.5 Tf 50 756 Td (  courses, students, progress tracking, workshops, and academic resources with clear UI,) Tj ET
+BT /F1 10.5 Tf 50 742 Td (  organized data presentation, and mobile-friendly access.) Tj ET
+BT /F1 10.5 Tf 50 722 Td (- Business Portfolio Website - Developed a professional business portfolio website with) Tj ET
+BT /F1 10.5 Tf 50 708 Td (  service sections, project highlights, testimonials, SEO-friendly structure, responsive) Tj ET
+BT /F1 10.5 Tf 50 694 Td (  design, and lead-capture contact forms.) Tj ET
+BT /F1 10.5 Tf 50 674 Td (- Personal Portfolio Website - Built a modern responsive personal portfolio website with dark) Tj ET
+BT /F1 10.5 Tf 50 660 Td (  theme, animated splash screen, typing hero text, project modals, skills progress bars,) Tj ET
+BT /F1 10.5 Tf 50 646 Td (  scroll reveal animations, social links, contact form validation, and Gmail SMTP contact form) Tj ET
+BT /F1 10.5 Tf 50 632 Td (  integration.) Tj ET
+BT /F2 15 Tf 50 602 Td (CV Project Summary) Tj ET
+0.10 0.58 0.86 RG 50 594 495 0 l S
+BT /F1 10.5 Tf 50 576 Td (Built multiple responsive and full-stack web applications including a school admin portal, food) Tj ET
+BT /F1 10.5 Tf 50 562 Td (ordering system, e-commerce platform, learning dashboard, business portfolio website, and personal) Tj ET
+BT /F1 10.5 Tf 50 548 Td (portfolio. Worked with HTML, CSS, JavaScript, PHP, MySQL, React, Node.js, Express, MongoDB,) Tj ET
+BT /F1 10.5 Tf 50 534 Td (Firebase, Tailwind CSS, Stripe, and SMTP email integration. Implemented admin dashboards,) Tj ET
+BT /F1 10.5 Tf 50 520 Td (authentication, role-based access, CRUD operations, cart and checkout flows, order tracking,) Tj ET
+BT /F1 10.5 Tf 50 506 Td (real-time data updates, contact forms, and responsive UI/UX designs.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000004138 00000 n 
+0000004274 00000 n 
+0000006225 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+6361
+%%EOF
